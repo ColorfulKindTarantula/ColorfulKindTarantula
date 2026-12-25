@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm ColorfulKindTarantula
 
-<!--
-**ColorfulKindTarantula/ColorfulKindTarantula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There is no place like ~. Self-taught developer.
 
-Here are some ideas to get you started:
+I'm a self-taught developer. Programmer by day, tinkerer by night. Writing from Aarhus Denmark.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Away from the keyboard
+
+- Enjoys open source and football
+- Usually outside when the weather cooperates
+
+## Random fact
+
+- ⚡ My first program was a calculator in BASIC.
+
+## Things I'm into
+
+- developer tooling
+- distributed systems
+
+## About me
+
+- 🔭 Currently building my dotfiles
+- 🎯 Interested in developer tooling and distributed systems
+- 📍 Based in Aarhus Denmark
+
+_Thanks for stopping by!_
